@@ -56,7 +56,7 @@ const values = [{
   accent: '#E8854A'
 }, {
   title: 'Innovatief',
-  text: 'We zijn een innovatieve partner die partijen met elkaar verbindt en zoekt naar een manier waarop het wel kan.',
+  text: 'We zijn een innovatieve partner die partijen met elkaar verbindt en zoekt naar een manier waarop het wél kan.',
   accent: '#6BA539'
 }, {
   title: 'Betrokken',
@@ -64,7 +64,7 @@ const values = [{
   accent: '#E8854A'
 }, {
   title: 'Kwaliteit',
-  text: 'We willen alleen maar steengoede dingen maken, die lang meegaan. En bijdragen aan een groene toekomst.',
+  text: 'We willen alleen maar steengoede dingen maken, die lang meegaan. Zo dragen we nú bij aan een groene toekomst.',
   accent: '#6BA539'
 }];
 
@@ -179,7 +179,7 @@ const OverOnsPage: React.FC = () => {
                   <span className="text-[#E8854A]">groei</span>
                 </h1>
 
-                <p className="text-base sm:text-lg md:text-xl text-gray-500 leading-relaxed mb-8 sm:mb-12 max-w-lg text-left">Wij willen graag bijdragen aan een gezond en leefbaar (stads)klimaat. Want de uitdagingen voor drukke steden worden alleen maar groter. Maar we zijn ervan overtuigd dat we door goed samen te werken, voor iedereen een duurzame toekomst kunnen creëren. </p>
+                <p className="text-base sm:text-lg md:text-xl text-gray-500 leading-relaxed mb-8 sm:mb-12 max-w-lg text-left">Wij willen graag bijdragen aan een gezond en leefbaar (stads)klimaat. Want de uitdagingen voor drukke steden worden alleen maar groter. Maar we zijn ervan overtuigd dat we, door goed samen te werken, voor iedereen een duurzame toekomst kunnen creëren. </p>
 
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                   <a href="#wie-zijn-wij" onClick={e => {
@@ -260,32 +260,33 @@ const OverOnsPage: React.FC = () => {
                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-8 tracking-tight">
                   Wat betekent NursiTree?
                 </h2>
-                <div className="space-y-6">
+                <div className="space-y-8">
                   <p className="text-lg text-white/85 leading-relaxed">
                     NursiTree is een samenvoeging van de woorden Nursery, City & Tree.{' '}
                     <br className="hidden sm:block" />
                     Want dat is wat we doen: we maken van de stad een boomkwekerij.
                   </p>
+
+                  {/* 3 blocks between the two paragraphs */}
+                  <div className="flex flex-wrap justify-center gap-5 sm:gap-6">
+                    {[{
+                    word: 'Nursery',
+                    sub: 'Kwekerij'
+                  }, {
+                    word: 'City',
+                    sub: 'Stad'
+                  }, {
+                    word: 'Tree',
+                    sub: 'Boom'
+                  }].map(item => <div key={item.word} className="min-w-[9.5rem] sm:min-w-[11rem] px-8 py-7 sm:px-10 sm:py-8 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 text-center">
+                        <div className="text-white font-bold text-2xl sm:text-3xl uppercase tracking-wide">{item.word}</div>
+                        <div className="text-white/70 text-sm sm:text-base uppercase tracking-wider mt-2">{item.sub}</div>
+                      </div>)}
+                  </div>
+
                   <p className="text-lg text-white/85 leading-relaxed">
                     Omdat goed groeiende bomen onmisbaar zijn voor een prettig leefklimaat in bebouwd gebied. Met het NursiTree-systeem zorgen we voor goed groeiende bomen waar het eerst niet mogelijk was.
                   </p>
-                </div>
-
-                {/* 3 blocks moved from former section 3 */}
-                <div className="flex flex-wrap justify-center gap-4 mt-10">
-                  {[{
-                  word: 'Nursery',
-                  sub: 'Kwekerij'
-                }, {
-                  word: 'City',
-                  sub: 'Stad'
-                }, {
-                  word: 'Tree',
-                  sub: 'Boom'
-                }].map(item => <div key={item.word} className="px-6 py-4 rounded-xl bg-white/15 backdrop-blur-sm border border-white/20 text-center">
-                      <div className="text-white font-bold text-lg">{item.word}</div>
-                      <div className="text-white/60 text-xs mt-0.5">{item.sub}</div>
-                    </div>)}
                 </div>
 
                 <div className="mt-12">

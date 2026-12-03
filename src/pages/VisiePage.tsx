@@ -169,7 +169,7 @@ const VisiePage: React.FC = () => {
                 </h1>
 
                 <p className="text-base sm:text-lg md:text-xl text-gray-500 leading-relaxed mb-8 sm:mb-12 max-w-lg text-left">
-                  Wij geloven in een toekomst waarin bomen niet worden beperkt door de stedelijke omgeving, maar hier juist in floreren.
+                  Wij geloven in een toekomst waarin bomen niet worden beperkt door de stedelijke omgeving, maar hier juist optimaal tot hun recht komen.
                 </p>
 
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
@@ -312,7 +312,7 @@ const VisiePage: React.FC = () => {
                 </p>
 
                 <div className="grid md:grid-cols-3 gap-10 lg:gap-12">
-                  {challenges.map((item, i) => <div key={item.title} className={`animate-on-scroll animate-on-scroll-delay-${i + 1} bg-white rounded-2xl border border-gray-100 hover:shadow-xl transition-all duration-300 group overflow-hidden flex flex-col`}>
+                  {challenges.map((item, i) => <div key={item.title} className={`animate-on-scroll animate-on-scroll-delay-${i + 1} bg-white rounded-2xl border border-gray-100 shadow-xl hover:shadow-2xl transition-all duration-300 group overflow-hidden flex flex-col`}>
                       <div className="aspect-[3/2] w-full overflow-hidden bg-gray-100">
                         <img src={item.image} alt={item.imageAlt} className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" loading="lazy" />
                       </div>
@@ -354,7 +354,7 @@ const VisiePage: React.FC = () => {
                 </p>
 
                 <p className="text-lg text-gray-500 leading-relaxed">
-                  Door flexibele bomen aan te leveren, die we plaatsen in door ons ontwikkelde en gepatenteerde Urban Tree Pits. Zo bieden de bomen wel alle voordelen, maar nemen ze minder ruimte in, zitten ze andere faciliteiten onder de grond niet in de weg én ben je de investering niet kwijt als de boom na een aantal jaar te groot wordt en moet verplaatsen.
+                  Door flexibele bomen aan te leveren, die we plaatsen in door ons ontwikkelde en gepatenteerde Urban Tree Pits. Zo bieden de bomen wel alle voordelen, maar nemen ze minder ruimte in, zitten ze andere faciliteiten onder de grond niet in de weg én ben je de investering niet kwijt als de boom na een aantal jaar te groot wordt en moet worden verplaatst.
                 </p>
 
                 <p className="text-lg text-gray-600 leading-relaxed font-medium">
@@ -517,7 +517,8 @@ const VisiePage: React.FC = () => {
             </h2>
 
             <p className="text-base sm:text-lg text-white/85 mb-8 sm:mb-12 max-w-2xl mx-auto leading-relaxed">
-              Benieuwd hoe NursiTree kan bijdragen aan jouw project? We denken graag met je mee.
+              Benieuwd hoe NursiTree kan bijdragen aan jouw project?<br />
+              We denken graag met je mee.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
               <Link to="/#contact-section" className="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-semibold transition-all duration-200 shadow-lg hover:shadow-xl flex items-center justify-center gap-2 bg-white text-[#E8854A] hover:bg-gray-50">
