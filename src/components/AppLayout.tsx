@@ -596,7 +596,7 @@ In onze Urban Tree Pits groeien bomen circa 20 jaar, waarna de bomen eenvoudig t
                   {/* Left — Image (fully visible, no cropping on any device) */}
                   <div className="animate-on-scroll relative max-md:landscape:max-w-[calc(100%-2rem)] max-md:landscape:mx-auto max-md:landscape:w-full">
                     <div className="rounded-2xl shadow-xl bg-white/5 overflow-hidden max-md:landscape:max-w-full">
-                      <img src="https://d64gsuwffb70l.cloudfront.net/682e0896b7c1872af32988f8_1776911910149_a16141e3.png" alt="NursiTree team aan het werk" className="w-full h-auto max-w-full object-contain block rounded-2xl" loading="lazy" />
+                      <img src="/images/gerbrand-van-de-weerd.jpg" alt="Gerbrand van de Weerd" className="w-full h-auto max-w-full object-contain block rounded-2xl" loading="lazy" />
                     </div>
                     {/* Accent card */}
                     <div className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 bg-white rounded-xl p-4 sm:p-6 shadow-xl hidden sm:block max-md:landscape:hidden">
