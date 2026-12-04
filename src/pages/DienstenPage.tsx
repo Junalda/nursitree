@@ -29,7 +29,7 @@ function useScrollReveal() {
 }
 
 /* ─── Services Data (with provided NursiTree photos) ─── */
-const services = [{
+const services: { image: string; imageAlt?: string; title: string; desc: string }[] = [{
   image: 'https://d64gsuwffb70l.cloudfront.net/682e0896b7c1872af32988f8_1778226586728_ae9224ba.jpeg',
   title: 'Advies & engineering',
   desc: 'Voor een optimaal resultaat zitten we het liefst zo vroeg mogelijk bij jullie aan tafel. Maar we gaan niet óp jullie stoel zitten. Het is jullie project, waarin jullie engineers de leiding hebben. Wij nemen wel graag een adviserende rol op onze expertise. Om het werk voor jullie zo eenvoudig mogelijk te maken, hebben we een handige toolkit gemaakt met standaardtekeningen, beschrijvingen en installatieprincipes. Ook denken we graag mee bij de inpassing van onze groeiplaats in het maaiveld.'
@@ -42,7 +42,8 @@ const services = [{
   title: 'Aanplant & nazorg',
   desc: 'Na de aanplanting kunnen we tijdens de kweekperiode ook de begeleidingssnoei verzorgen. Als jullie hiervoor zelf de faciliteiten en teams in huis hebben, delen we natuurlijk alle kennis en instructies die nodig zijn om de boom binnen ons systeem zo goed mogelijk te laten groeien. Omdat we met levend materiaal werken, is niet alles te voorspellen. Daarom zorgen we altijd voor een goede overdracht, waarbij we alle randvoorwaarden voor een succesvolle verplanting hebben geoptimaliseerd.'
 }, {
-  image: 'https://d64gsuwffb70l.cloudfront.net/682e0896b7c1872af32988f8_1778348822605_69d4f9cf.PNG',
+  image: '/images/platform-monitoring.jpg',
+  imageAlt: 'Gerbrand van de Weerd',
   title: 'Platform & Monitoring',
   desc: 'Als de boom is aangeplant, registreren we deze op ons eigen digitale platform. Daar leggen we alle belangrijke gegevens per boom vast en houden we alle bomen die we aanplanten goed in de gaten. Als eigenaar krijg je ruim op tijd een seintje van ons dat de boom klaar is om te verplanten, zodat we samen een geschikte plek kunnen vinden.'
 }, {
@@ -175,7 +176,7 @@ const DienstenPage: React.FC = () => {
                     <div className="w-full sm:w-48 lg:w-56 flex-shrink-0 overflow-hidden rounded-2xl bg-gray-100 aspect-[4/3]">
                       <img
                         src={service.image}
-                        alt={service.title}
+                        alt={service.imageAlt ?? service.title}
                         className="block w-full h-full object-cover"
                         loading="lazy"
                       />
