@@ -359,7 +359,7 @@ const OverOnsPage: React.FC = () => {
                   Inmiddels is Tony aan een andere uitdaging begonnen en zet Gerbrand zich vol overgave in voor NursiTree.
                 </p>
                 <p className="text-lg text-gray-600 leading-relaxed text-left">
-                  We werken op het snijvlak van{' '}
+                  Er wordt gewerkt op het snijvlak van{' '}
                   <span className="font-semibold text-gray-900">bouwkunde</span>,{' '}
                   <span className="font-semibold text-gray-900">techniek</span>,{' '}
                   <span className="font-semibold text-gray-900">industrieel ontwerp</span>,{' '}
