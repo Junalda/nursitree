@@ -6,8 +6,7 @@ import SEO from '@/components/SEO';
 
 /* ─── Images ─── */
 const HERO_IMG = 'https://d64gsuwffb70l.cloudfront.net/69cd2e1dc76c2b3ecc191d41_1777924827710_9b14aa7d.jpg';
-const TONY_IMG = 'https://d64gsuwffb70l.cloudfront.net/682e0896b7c1872af32988f8_1777917750409_5cc1e341.jpg';
-const GERBRAND_IMG = 'https://d64gsuwffb70l.cloudfront.net/682e0896b7c1872af32988f8_1777917748637_d70304eb.jpg';
+const GERBRAND_IMG = 'https://d64gsuwffb70l.cloudfront.net/682e0896b7c1872af32988f8_1777917750409_5cc1e341.jpg';
 const SERVICES_IMG = 'https://d64gsuwffb70l.cloudfront.net/682e0896b7c1872af32988f8_1777923527304_9779bb96.png';
 
 /* Scroll animation hook */
@@ -109,7 +108,6 @@ const testimonials = [{
 }];
 
 const OverOnsPage: React.FC = () => {
-  const [showFullTony, setShowFullTony] = useState(false);
   const [showFullGerbrand, setShowFullGerbrand] = useState(false);
   const pageRef = useScrollReveal();
   const heroRef = useRef<HTMLDivElement>(null);
@@ -128,7 +126,7 @@ const OverOnsPage: React.FC = () => {
     });
   }, []);
   return <PageLayout>
-      <SEO title="Over ons | NursiTree — Tony Hoekstra & Gerbrand van de Weerd" description="Maak kennis met NursiTree: oprichters Tony Hoekstra en Gerbrand van de Weerd, hun missie voor stedelijke vergroening en de waarden achter de Urban Tree Pit." keywords="Over NursiTree, Tony Hoekstra, Gerbrand van de Weerd, Urban Tree Pit oprichters, stedelijke vergroening, missie NursiTree, boomtechnologie" breadcrumbs={[{
+      <SEO title="Over ons | NursiTree — Gerbrand van de Weerd" description="Maak kennis met NursiTree: oprichter Gerbrand van de Weerd, de missie voor stedelijke vergroening en de waarden achter de Urban Tree Pit." keywords="Over NursiTree, Gerbrand van de Weerd, Urban Tree Pit oprichter, stedelijke vergroening, missie NursiTree, boomtechnologie" breadcrumbs={[{
       name: 'Home',
       url: 'https://www.nursitree.com/'
     }, {
@@ -139,18 +137,15 @@ const OverOnsPage: React.FC = () => {
       '@type': 'AboutPage',
       name: 'Over NursiTree',
       url: 'https://www.nursitree.com/over-ons',
-      description: 'Over NursiTree: het verhaal, de missie en de oprichters Tony Hoekstra en Gerbrand van de Weerd, die met de Urban Tree Pit van de stad een boomkwekerij maken.',
+      description: 'Over NursiTree: het verhaal, de missie en oprichter Gerbrand van de Weerd, die met de Urban Tree Pit van de stad een boomkwekerij maakt.',
       mainEntity: {
         '@type': 'Organization',
         name: 'NursiTree B.V.',
         url: 'https://www.nursitree.com/',
-        founder: [{
-          '@type': 'Person',
-          name: 'Tony Hoekstra'
-        }, {
+        founder: {
           '@type': 'Person',
           name: 'Gerbrand van de Weerd'
-        }]
+        }
       }
     }} />
       <div ref={pageRef}>
@@ -320,12 +315,12 @@ const OverOnsPage: React.FC = () => {
               </h2>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-10 lg:gap-14 max-w-5xl mb-20 max-md:landscape:max-w-[640px] max-md:landscape:mx-auto max-md:landscape:px-2 max-md:landscape:gap-6">
+            <div className="max-w-lg mx-auto mb-20 max-md:landscape:max-w-md max-md:landscape:px-2">
 
               {/* Gerbrand */}
               <div className="animate-on-scroll bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl transition-all duration-300 group">
                 <div className="relative h-80 sm:h-96 max-md:landscape:h-72 overflow-hidden">
-                  <img src={TONY_IMG} alt="Gerbrand van de Weerd" className="w-full h-full object-cover object-top max-md:landscape:object-[center_30%] transition-transform duration-500" />
+                  <img src={GERBRAND_IMG} alt="Gerbrand van de Weerd" className="w-full h-full object-cover object-top max-md:landscape:object-[center_30%] transition-transform duration-500" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
                   <div className="absolute bottom-6 left-6 right-6 max-md:landscape:bottom-3 max-md:landscape:left-4 max-md:landscape:right-4">
                     <h3 className="text-2xl font-bold text-white max-md:landscape:text-lg">Gerbrand van de Weerd</h3>
@@ -337,35 +332,10 @@ const OverOnsPage: React.FC = () => {
                       Als kind ging ik met mijn vader mee langs aanleg- en onderhoudsprojecten en wilde ik uitvoerder bij een aannemersbedrijf worden.
                     </p>
                     <p className="text-white/90 text-[14px] leading-relaxed mb-3">
-                      Ik ben in mijn werk altijd op zoek geweest naar hoe dingen beter kunnen. En juist de dingen waarvan iedereen zegt dat het lastig is, blijven mij triggeren.
+                      Ik ben in mijn werk altijd op zoek geweest naar hoe dingen beter kunnen. En juist die dingen waarvan iedereen zegt dat het lastig is, blijven mij triggeren.
                     </p>
                     <p className="text-white/90 text-[14px] leading-relaxed">
                       Ik zoek daarvoor altijd naar creatieve oplossingen met een focus op duurzame resultaten.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              {/* Tony */}
-              <div className="animate-on-scroll animate-on-scroll-delay-2 bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl transition-all duration-300 group">
-                <div className="relative h-80 sm:h-96 max-md:landscape:h-72 overflow-hidden">
-                  <img src={GERBRAND_IMG} alt="Tony Hoekstra" className="w-full h-full object-cover object-top max-md:landscape:object-[center_30%] transition-transform duration-500" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
-                  <div className="absolute bottom-6 left-6 right-6 max-md:landscape:bottom-3 max-md:landscape:left-4 max-md:landscape:right-4">
-                    <h3 className="text-2xl font-bold text-white max-md:landscape:text-lg">Tony Hoekstra</h3>
-                    <p className="text-white/70 text-sm mt-1 max-md:landscape:text-xs max-md:landscape:mt-0">Co-founder</p>
-                  </div>
-
-                  {/* Desktop-only hover overlay with personal text */}
-                  <div className="hidden lg:flex absolute inset-0 bg-black/75 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out flex-col justify-center px-8 py-6">
-                    <p className="text-white/90 text-[14px] leading-relaxed mb-3">
-                      Vroeger wilde ik dierenarts worden, maar uiteindelijk heb ik de opleiding Landscape and Environment Management gedaan.
-                    </p>
-                    <p className="text-white/90 text-[14px] leading-relaxed mb-3">
-                      Bij Bomenwacht heb ik zowel op project- als op managementniveau veel geleerd, maar wat ik zo mooi vind aan NursiTree is dat we iets complex zo simpel mogelijk laten ogen.
-                    </p>
-                    <p className="text-white/90 text-[14px] leading-relaxed">
-                      Als ecoloog vind ik het mooi om waarde toe te voegen aan het bebouwde gebied. In groengebieden regelt de natuur dat zelf wel.
                     </p>
                   </div>
                 </div>
@@ -377,11 +347,16 @@ const OverOnsPage: React.FC = () => {
             <div className="max-w-3xl animate-on-scroll">
               <div className="space-y-6">
                 <p className="text-lg text-gray-600 leading-relaxed text-left">
-                  Wij zijn Tony en Gerbrand, de oprichters en gezichten achter NursiTree en ontwikkelaars van BRENT, onze eerste Urban Tree Pit.
+                  Ik ben Gerbrand, één van de oprichters en het gezicht achter NursiTree en ontwikkelaar van BRENT, de eerste Urban Tree Pit.
                 </p>
-                <p className="text-lg text-gray-600 leading-relaxed text-left">Onze roots liggen in de bomenwereld. Als collega's bij Bomenwacht Nederland zagen we bij verschillende uitdagingen in de ruimtelijke ontwikkeling dat partijen elkaar nog niet goed weten te vinden.</p>
                 <p className="text-lg text-gray-600 leading-relaxed text-left">
-                  Daarom gingen we samen aan de slag, en bedachten een slimme, inmiddels gepatenteerde oplossing voor de buitenruimte van morgen.
+                  Mijn roots liggen in de bomenwereld. Bij Bomenwacht Nederland zag ik, samen met oud-collega en mede-oprichter Tony Hoekstra, dat bij verschillende uitdagingen in de ruimtelijke ontwikkeling dat partijen elkaar nog niet goed weten te vinden.
+                </p>
+                <p className="text-lg text-gray-600 leading-relaxed text-left">
+                  Daarom gingen we samen aan de slag en bedachten een slimme, inmiddels gepatenteerde oplossing voor de buitenruimte van morgen.
+                </p>
+                <p className="text-lg text-gray-600 leading-relaxed text-left">
+                  Inmiddels is Tony aan een andere uitdaging begonnen en zet Gerbrand zich vol overgave in voor NursiTree.
                 </p>
                 <p className="text-lg text-gray-600 leading-relaxed text-left">
                   We werken op het snijvlak van{' '}
@@ -466,8 +441,8 @@ const OverOnsPage: React.FC = () => {
               </h2>
             </div>
 
-            <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 max-md:landscape:gap-6 max-w-6xl">
-              {/* Tony's story */}
+            <div className="max-w-xl">
+              {/* Gerbrand */}
               <div className="animate-on-scroll bg-gray-50 rounded-2xl p-10 lg:p-12 max-md:landscape:p-6 border border-gray-100 relative">
                 <div className="absolute top-10 right-10 max-md:landscape:top-5 max-md:landscape:right-5 opacity-10">
                   <Quote className="w-16 h-16 max-md:landscape:w-10 max-md:landscape:h-10 text-[#E8854A]" />
@@ -475,7 +450,7 @@ const OverOnsPage: React.FC = () => {
 
                 <div className="flex items-center gap-4 max-md:landscape:gap-3 mb-10 max-md:landscape:mb-5">
                   <div className="w-16 h-16 max-md:landscape:w-12 max-md:landscape:h-12 rounded-full overflow-hidden border-2 border-[#E8854A]/20 flex-shrink-0">
-                    <img src={TONY_IMG} alt="Tony Hoekstra" className="w-full h-full object-cover" />
+                    <img src={GERBRAND_IMG} alt="Gerbrand van de Weerd" className="w-full h-full object-cover" />
                   </div>
                   <div>
                     <h3 className="text-lg max-md:landscape:text-base font-bold text-gray-900">Gerbrand van de Weerd</h3>
@@ -488,42 +463,10 @@ const OverOnsPage: React.FC = () => {
                     Als kind ging ik met mijn vader mee langs aanleg- en onderhoudsprojecten en wilde ik uitvoerder bij een aannemersbedrijf worden.
                   </p>
                   <p className="text-gray-600 max-md:landscape:text-sm leading-relaxed max-md:landscape:leading-snug text-left">
-                    Ik ben in mijn werk altijd op zoek geweest naar hoe dingen beter kunnen. En juist de dingen waarvan iedereen zegt dat het lastig is, blijven mij triggeren.
-                  </p>
-                  {showFullTony && <p className="text-gray-600 max-md:landscape:text-sm leading-relaxed max-md:landscape:leading-snug text-left">
-                      Ik zoek daarvoor altijd naar creatieve oplossingen met een focus op duurzame resultaten.
-                    </p>}
-                  <button onClick={() => setShowFullTony(!showFullTony)} className="text-[#E8854A] text-sm max-md:landscape:text-xs font-semibold hover:underline transition-all mt-2 max-md:landscape:mt-1">
-                    {showFullTony ? 'Minder lezen' : 'Meer lezen'}
-                  </button>
-                </div>
-              </div>
-
-              {/* Gerbrand's story */}
-              <div className="animate-on-scroll animate-on-scroll-delay-2 bg-gray-50 rounded-2xl p-10 lg:p-12 max-md:landscape:p-6 border border-gray-100 relative">
-                <div className="absolute top-10 right-10 max-md:landscape:top-5 max-md:landscape:right-5 opacity-10">
-                  <Quote className="w-16 h-16 max-md:landscape:w-10 max-md:landscape:h-10 text-[#E8854A]" />
-                </div>
-
-                <div className="flex items-center gap-4 max-md:landscape:gap-3 mb-10 max-md:landscape:mb-5">
-                  <div className="w-16 h-16 max-md:landscape:w-12 max-md:landscape:h-12 rounded-full overflow-hidden border-2 border-[#E8854A]/20 flex-shrink-0">
-                    <img src={GERBRAND_IMG} alt="Gerbrand van de Weerd" className="w-full h-full object-cover" />
-                  </div>
-                  <div>
-                    <h3 className="text-lg max-md:landscape:text-base font-bold text-gray-900">Tony Hoekstra</h3>
-                    <p className="text-[#E8854A] text-sm max-md:landscape:text-xs font-medium italic">'Nieuwe werelden openen'</p>
-                  </div>
-                </div>
-
-                <div className="space-y-4 max-md:landscape:space-y-2 relative z-10">
-                  <p className="text-gray-600 max-md:landscape:text-sm leading-relaxed max-md:landscape:leading-snug text-left">
-                    Vroeger wilde ik dierenarts worden, maar uiteindelijk heb ik de opleiding Landscape and Environment Management gedaan.
-                  </p>
-                  <p className="text-gray-600 max-md:landscape:text-sm leading-relaxed max-md:landscape:leading-snug text-left">
-                    Bij Bomenwacht heb ik zowel op project- als op managementniveau veel geleerd, maar wat ik zo mooi vind aan NursiTree is dat we iets complex zo simpel mogelijk laten ogen.
+                    Ik ben in mijn werk altijd op zoek geweest naar hoe dingen beter kunnen. En juist die dingen waarvan iedereen zegt dat het lastig is, blijven mij triggeren.
                   </p>
                   {showFullGerbrand && <p className="text-gray-600 max-md:landscape:text-sm leading-relaxed max-md:landscape:leading-snug text-left">
-                      Als ecoloog vind ik het mooi om waarde toe te voegen aan het bebouwde gebied. In groengebieden regelt de natuur dat zelf wel.
+                      Ik zoek daarvoor altijd naar creatieve oplossingen met een focus op duurzame resultaten.
                     </p>}
                   <button onClick={() => setShowFullGerbrand(!showFullGerbrand)} className="text-[#E8854A] text-sm max-md:landscape:text-xs font-semibold hover:underline transition-all mt-2 max-md:landscape:mt-1">
                     {showFullGerbrand ? 'Minder lezen' : 'Meer lezen'}
