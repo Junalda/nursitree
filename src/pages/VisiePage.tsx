@@ -443,7 +443,7 @@ const VisiePage: React.FC = () => {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="animate-on-scroll rounded-2xl overflow-hidden shadow-xl">
-                <img src="https://d64gsuwffb70l.cloudfront.net/682e0896b7c1872af32988f8_1776932681769_aa9a7dbb.jpg" alt="NursiTree project" className="w-full h-[350px] lg:h-[420px] object-cover" />
+                <img src="/images/visie.jpg" alt="Gerbrand van de Weerd bij een boom" className="w-full h-[350px] lg:h-[420px] object-cover" />
               </div>
               <div className="animate-on-scroll animate-on-scroll-delay-2 flex flex-col justify-center lg:pl-8">
                 <span className="text-[#E8854A] text-sm font-semibold uppercase tracking-wider">In de praktijk</span>
